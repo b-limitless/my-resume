@@ -12,9 +12,9 @@ Experienced in building the systems behind money: how it moves, how it is record
 
 Hands-on engineering leader with 12+ years of experience across fintech and other industries, from enterprises to high-growth startups. My focus is next-generation digital payments and financial infrastructure: moving money across borders, between fiat and digital assets, over traditional payment rails and blockchain networks, with end-to-end experience across the platform layer other businesses build on, from bank and blockchain integrations to wallets, on/off-ramps and the ledger behind every balance.
 
-Experienced across the full ecosystem behind it: building systems that work with chartered banks, licensed payment providers (EMIs) offering banking-as-a-service, payment networks and crypto custodians, within the licensing and regulatory obligations that let a company hold, move and convert customer fiat and crypto.
+Experienced across the full ecosystem behind it: building systems that work with chartered banks, licensed payment providers (EMIs) offering banking-as-a-service, payment networks and crypto custodians, within the licensing and regulatory frameworks that govern how a company hold, move and convert customer fiat and crypto.
 
-I turn that into technical strategy and secure, compliant, cloud-native systems on AWS, working closely with partners, product, commercial, compliance and engineering teams toward shared business goals.
+Translating business goals into technical strategy and secure, compliant, cloud-native systems on AWS, in close collaboration with partners, product, commercial, compliance and engineering teams.
 
 ---
 
