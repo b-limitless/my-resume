@@ -52,7 +52,7 @@ Next-generation digital payments and financial infrastructure: institutional-gra
 
 ### Principal Software Engineer, Avrioc Technologies
 
-*Abu Dhabi · Jun 2024 – Mar 2026*
+*Abu Dhabi · On-site · Jun 2024 – Mar 2026*
 
 Digital payments and wallet platform for consumers and businesses, handling payments, money movement and fund management for users in the UAE and internationally.
 
@@ -61,15 +61,15 @@ Digital payments and wallet platform for consumers and businesses, handling paym
 - Worked with compliance and business stakeholders to turn payment regulations and product needs into secure, auditable systems.
 - Led and mentored a team of 8–10 engineers, owning technical delivery from design to production.
 
-### Senior Software Engineer (Independent), Fiverr
+### Senior Software Engineer, Fiverr
 
-*Remote · May 2023 – May 2024*
+*Freelancer · Remote · May 2023 – May 2024*
 
 - Architected a microservice-based tailoring automation platform covering orders, customization, payments and customer workflows (TypeScript, Node.js, PostgreSQL, RabbitMQ, AWS, React micro-frontends).
 
 ### Senior Software Engineer, Getbee
 
-*Dubai · Jan 2022 – Feb 2023*
+*Dubai · Remote · Jan 2022 – Feb 2023*
 
 Live video commerce platform connecting in-store sales experts with online shoppers across the EU, the US and the Middle East.
 
@@ -77,7 +77,7 @@ Live video commerce platform connecting in-store sales experts with online shopp
 
 ### Lead Software Engineer, Wealthface
 
-*Dubai · Apr 2019 – Dec 2021*
+*Dubai · On-site · Apr 2019 – Dec 2021*
 
 Digital investment and trading platform offering smart portfolios and trading in 8,500+ global stocks and ETFs.
 
