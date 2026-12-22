@@ -44,6 +44,7 @@ Next-generation digital payments and financial infrastructure: institutional-gra
 - Architecting **event-driven, serverless services on AWS** that communicate through shared event contracts across multiple engineering teams.
 - Leading the **migration of live financial flows** from a legacy system using feature flags, automated parity checks and data backfills.
 - Improving **operational excellence**: observability and alerting, a full local cloud environment, and faster CI/CD.
+- Part of the weekly **release and on-call rotation**: coordinating releases across teams from staging to production.
 - Strengthened **AI-assisted development** in the team's workflow, including agent skills that capture domain and codebase knowledge so engineers and AI agents are productive from day one.
 - Mentoring engineers and setting standards for code quality, testing and design reviews.
 
