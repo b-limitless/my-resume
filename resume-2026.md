@@ -101,4 +101,4 @@ Digital investment and trading platform offering smart portfolios and trading in
 - **Bachelor's Degree, Business Studies**, Tribhuvan University · 2008 – 2014 (financial accounting, financial management, business law, economics)
 - **Vocational Education, Computer Science** · 2009 – 2011
 
-**Languages:** English (fluent) · Norwegian (fluent) · Nepali (native) · **Other:** UAE driving licence · References available on request
+**Languages:** English (fluent) · Norwegian (fluent) · Nepali (native)
