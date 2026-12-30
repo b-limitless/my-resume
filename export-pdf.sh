@@ -1,8 +1,21 @@
 #!/usr/bin/env bash
-# Usage: ./export-pdf.sh [input.md]  -> writes input.pdf next to it
+# Usage: ./export-pdf.sh [--letter] [input.md]  -> writes input.pdf next to it
+# --letter: airy cover-letter layout instead of the dense resume layout.
 set -euo pipefail
 
 cd "$(dirname "$0")"
+LETTER_CSS=""
+if [[ "${1:-}" == "--letter" ]]; then
+  shift
+  LETTER_CSS='
+  @page { size: A4; margin: 22mm 24mm; }
+  body { font-size: 10.5pt; line-height: 1.6; color: #222; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  h1 + p { color: #555; font-size: 9pt; margin: 0 0 28px; padding-bottom: 12px;
+           border-bottom: 1px solid #ddd; }
+  p { margin: 0 0 12px; }
+  .sign { margin-top: 24px; line-height: 1.5; }'
+fi
 FONTS="file://$PWD/fonts"
 INPUT="${1:-resume-2026.md}"
 OUTPUT="${INPUT%.md}.pdf"
@@ -34,6 +47,7 @@ cat > "$HTML" <<EOF
   a { color: #0a58ca; text-decoration: underline; text-underline-offset: 2px; }
   h3, h3 + p { break-after: avoid; }
   li { break-inside: avoid; }
+$LETTER_CSS
 </style></head>
 <body>$BODY</body></html>
 EOF
