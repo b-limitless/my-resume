@@ -99,7 +99,7 @@ Digital investment and trading platform offering smart portfolios and trading in
 ## Certifications & Education
 
 - **AWS Certified Solutions Architect – Associate** · May 2025 (valid until May 2028)
-- **Bachelor's Degree, Business Studies**, Tribhuvan University · 2008 – 2014 · recognised in the UAE, Norway and Germany (ZAB) (financial accounting, financial management, business law, economics)
+- **Bachelor's Degree, Business Studies**, Tribhuvan University · 2008 – 2014 (financial accounting, financial management, business law, economics)
 - **Vocational Education, Computer Science** · 2009 – 2011
 
 **Languages:** English (fluent) · Norwegian (fluent) · Nepali (native)
