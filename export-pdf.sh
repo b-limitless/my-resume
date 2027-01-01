@@ -53,6 +53,6 @@ $LETTER_CSS
 EOF
 
 "$CHROME" --headless --disable-gpu --no-pdf-header-footer --allow-file-access-from-files \
-  --print-to-pdf="$PWD/$OUTPUT" "file://$HTML" 2>/dev/null
+  --print-to-pdf="$(cd "$(dirname "$OUTPUT")" && pwd)/$(basename "$OUTPUT")" "file://$HTML" 2>/dev/null
 
 echo "Created $OUTPUT"
